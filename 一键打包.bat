@@ -1,0 +1,9 @@
+@echo off
+echo 正在安装依赖...
+call npm install
+echo 正在构建前端...
+call npm run build
+echo 正在打包 exe...
+call npm run dist
+echo 打包完成！exe 位于 release 文件夹中。
+pause
